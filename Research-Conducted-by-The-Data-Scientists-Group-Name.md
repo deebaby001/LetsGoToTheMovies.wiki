@@ -9,5 +9,5 @@
 ==========================================
 ## JL
 ==========================================
-## Donna "Dee" Hardy, Data Scientist## 
+## Donna "Dee" Hardy, Data Scientist
 I am currently residing in the metro Atlanta, GA area. I am working on multiple independent projects within the realm of Data Science. Specifically, one project in Kaggle where I have been challenged to perform sizing of a specific type of player injury for the NFL. I have an independent study mentor who is reviewing my projects and mentoring my choices of PhD programs. I am also inventing a technology tool to aid a specific underserved special needs community. I love to cook, videotape my cat playing and watching celebrity gossip channels.
